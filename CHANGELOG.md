@@ -4,6 +4,20 @@ A running log of website changes, SEO actions, marketing campaigns, and platform
 
 ---
 
+## 2026-12-29
+
+### El Niño Campaign — December NOAA Refresh & Winter Messaging
+- **Forecast (`/el-nino-tree-preparation/`):** updated the NOAA fact from the Nov 12, 2026 ENSO Diagnostic Discussion to the Dec 10, 2026 discussion: El Niño Advisory remains in effect; strong-to-very strong El Niño likely through January–March 2027 (greater than an 81% chance, up from greater than 79%), then weakening through the spring. Next ENSO update: Jan 14, 2027.
+- **California outlook:** added NOAA's Dec 17, 2026 Seasonal Outlook (above-normal precipitation very likely across California and much of the Southwest, January–March 2027), stated as a broad regional outlook and not a local forecast. Next seasonal outlook: Jan 21, 2027.
+- **Cal OES reference:** Sept 21, 2026 state-of-emergency proclamation kept, now worded as an earlier-season announcement. "What This Doesn't Mean" disclaimer unchanged.
+- **Winter messaging:** replaced fall / before-winter wording with evaluation between storms; new headings "What El Niño Means for California This Winter.", "Throughout the Winter Season" and "Protect Your Property This Winter."
+- **Winter tree safety:** added repeated storms and saturated soils, wet snow with wind loading, broken limbs, newly leaning trees, and guidance to stay clear of unstable trees, hanging limbs and downed power lines.
+- **Homepage (`index.html`):** El Niño section headline is now "El Niño Is Here. Are Your Trees Ready?" with an updated description; carousel, photos, CTAs and layout unchanged.
+- **SEO:** refreshed the landing page meta, Open Graph and Twitter descriptions and the matching WebPage/Service schema descriptions. Titles, URL, canonical and tracking unchanged.
+- **Sitemap:** `lastmod` set to 2026-12-29 for the homepage (newly added) and the El Niño page.
+
+---
+
 ## 2026-11-17
 
 ### El Niño Campaign — November NOAA Advisory Refresh
